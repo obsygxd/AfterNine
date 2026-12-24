@@ -4,6 +4,10 @@
 
 # AfterNine — Dynamic Main Menu for BeamNG.drive
 
+## Security
+
+VirusTotal scan results : https://www.virustotal.com/gui/file/8630b2bf4f74e67aed87e2fdabd79fa62d63f768cc1583e9c2698b09c8dee40d?nocache=1
+
 **Your game. Your garage.**
 
 AfterNine replaces the BeamNG.drive main menu with a live 3D showroom. A parked car, moving cameras, ambient sound and menu music greet you when you start the game.
