@@ -80,7 +80,7 @@ The following issues are currently known:
 |---|---|
 | License Plate | Changing the license plate text does not work. |
 | Car Stats | The vehicle statistics section is currently non-functional. |
-| H Key | Pressing the H key does not trigger its intended action. |
+| Photo Mode | Pressing the H key does not trigger its intended action. |
 | Presets | The preset functionality is currently non-functional. |
 | Vehicle Paint | Original vehicle configuration colors may not load correctly. |
 | Mod Compatibility | Certain third-party vehicles may experience compatibility issues. |
