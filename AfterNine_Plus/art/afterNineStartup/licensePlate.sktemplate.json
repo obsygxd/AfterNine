@@ -1,0 +1,59 @@
+{
+  "name": "AfterNine+ Showroom",
+  "type": "licenseplate",
+  "version": 3,
+  "vars": {
+    "plate": {
+      "type": "string",
+      "default": "AFTERNINE+",
+      "minLength": 0,
+      "maxLength": 10
+    }
+  },
+  "format": {
+    "30-15": {
+      "size": [512, 256],
+      "background": "#111417",
+      "emboss": 1,
+      "root": {
+        "name": "root",
+        "style": { "alignItems": "center", "justifyContent": "center" },
+        "children": [
+          {
+            "name": "plate",
+            "type": "text",
+            "text": "{plate}",
+            "font": "plate",
+            "fontSize": 92,
+            "letterSpacing": 2,
+            "fit": "shrink",
+            "color": "#ffd475",
+            "style": { "position": "absolute", "width": "90%" }
+          }
+        ]
+      }
+    },
+    "52-11": {
+      "size": [1024, 196],
+      "background": "#111417",
+      "emboss": 1,
+      "root": {
+        "name": "root",
+        "style": { "alignItems": "center", "justifyContent": "center" },
+        "children": [
+          {
+            "name": "plate",
+            "type": "text",
+            "text": "{plate}",
+            "font": "plate",
+            "fontSize": 132,
+            "letterSpacing": 5,
+            "fit": "shrink",
+            "color": "#ffd475",
+            "style": { "position": "absolute", "width": "88%" }
+          }
+        ]
+      }
+    }
+  }
+}
