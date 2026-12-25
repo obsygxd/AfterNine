@@ -1,8 +1,6 @@
 
 ## Security
 
-VirusTotal scan results : https://www.virustotal.com/gui/file/8630b2bf4f74e67aed87e2fdabd79fa62d63f768cc1583e9c2698b09c8dee40d?nocache=1
-
 # AfterNine+
 
 ### A customizable dynamic main menu for BeamNG.drive
@@ -40,10 +38,9 @@ Your vehicles, your music, your atmosphere.
 
 ## Installation
 
-1. Download AfterNine+.
-2. Place `AfterNine_Plus.zip` into your BeamNG.drive mods folder.
-3. Enable the mod in the Mod Manager.
-4. Restart the game.
+1. Place `AfterNine_Plus.zip` into your BeamNG.drive mods folder.
+2. Enable the mod in the Mod Manager.
+3. Restart the game.
 
 ## Performance
 
@@ -65,3 +62,10 @@ When reporting an issue, please include your BeamNG.drive version and a detailed
 AfterNine+ is an independent third-party modification and is not affiliated with or endorsed by BeamNG GmbH.
 
 **AfterNine+ | Developed by obsygxd**
+
+
+All features are included, with no paywalls, premium upgrades or restricted functionality.
+
+Thank you to everyone who supported the project, provided feedback and helped improve AfterNine+.
+
+Enjoy your new main menu.
