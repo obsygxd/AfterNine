@@ -3,6 +3,20 @@
 
 [View VirusTotal scan results](https://www.virustotal.com/gui/file/6ba50315b5831a175645bf16c79411f041892e6d5b79a4d7b74c80c130f08563?nocache=1)
 
+<p align="center">
+  <img src="plus-cover.png" width="600">
+</p>
+
+<p align="center">
+  <b>A customizable dynamic main menu for BeamNG.drive</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Price-Free-brightgreen">
+  <img src="https://img.shields.io/badge/Game-BeamNG.drive-orange">
+  <img src="https://img.shields.io/badge/Platform-PC-blue">
+</p>
+
 # AfterNine+
 
 ### A customizable dynamic main menu for BeamNG.drive
