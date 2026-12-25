@@ -23,15 +23,17 @@
 
 ### A customizable dynamic main menu for BeamNG.drive
 
-<p align="center">
-  <img src="plus.gif" width="100%">
-</p>
-
 AfterNine+ transforms the default BeamNG.drive main menu into a fully customizable, real-time 3D automotive showroom.
 
 Your vehicles, your music, your atmosphere.
 
 All features are included, with no paywalls, premium upgrades or restricted functionality.
+
+
+<p align="center">
+  <img src="plus.gif" width="100%">
+</p>
+
 
 ## Features
 
