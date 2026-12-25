@@ -9,6 +9,8 @@ AfterNine+ transforms the default BeamNG.drive main menu into a fully customizab
 
 Your vehicles, your music, your atmosphere.
 
+All features are included, with no paywalls, premium upgrades or restricted functionality.
+
 ## Features
 
 ### Dynamic Main Menu
@@ -61,11 +63,9 @@ When reporting an issue, please include your BeamNG.drive version and a detailed
 
 AfterNine+ is an independent third-party modification and is not affiliated with or endorsed by BeamNG GmbH.
 
-**AfterNine+ | Developed by obsygxd**
-
-
-All features are included, with no paywalls, premium upgrades or restricted functionality.
+## AfterNine+ | Developed by obsygxd
 
 Thank you to everyone who supported the project, provided feedback and helped improve AfterNine+.
 
 Enjoy your new main menu.
+
