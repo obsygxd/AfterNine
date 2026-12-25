@@ -74,14 +74,30 @@ AfterNine+ renders a real-time 3D environment directly in the main menu. Perform
 
 ## Known Issues
 
-- Original vehicle configuration colors may not always load correctly.
-- Compatibility with certain third-party vehicle mods may vary.
+The following issues are currently known:
 
-## Feedback & Bug Reports
+| Feature | Description |
+|---|---|
+| License Plate | Changing the license plate text does not work. |
+| Car Stats | The vehicle statistics section is currently non-functional. |
+| H Key | Pressing the H key does not trigger its intended action. |
+| Presets | The preset functionality is currently non-functional. |
+| Vehicle Paint | Original vehicle configuration colors may not load correctly. |
+| Mod Compatibility | Certain third-party vehicles may experience compatibility issues. |
 
-Please use the GitHub Issues section to report bugs, suggest improvements or share feedback.
+## Reporting Issues
 
-When reporting an issue, please include your BeamNG.drive version and a detailed description of the problem.
+If you encounter a bug that is not listed above, please report it through [GitHub Issues](../../issues).
+
+When submitting a bug report, please include:
+
+- BeamNG.drive version
+- Steps to reproduce the issue
+- Expected behavior
+- Actual behavior
+- Screenshots or logs, if available
+
+Thank you for your patience and feedback.
 
 ## Disclaimer
 
