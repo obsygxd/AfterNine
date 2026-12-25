@@ -12,9 +12,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Price-Free-brightgreen">
-  <img src="https://img.shields.io/badge/Game-BeamNG.drive-orange">
-  <img src="https://img.shields.io/badge/Platform-PC-blue">
+  <img src="https://img.shields.io/badge/AfterNine+-Dynamic_Menu-eab308?style=flat-square">
+  <img src="https://img.shields.io/badge/AfterNine-Studio-eab308?style=flat-square">
+  <img src="https://img.shields.io/badge/Custom-Music-eab308?style=flat-square">
+  <img src="https://img.shields.io/badge/Real--Time-3D-eab308?style=flat-square">
 </p>
 
 # AfterNine+
