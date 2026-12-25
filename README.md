@@ -29,11 +29,11 @@ Your vehicles, your music, your atmosphere.
 
 All features are included, with no paywalls, premium upgrades or restricted functionality.
 
+<h2>Showcase</h2>
 
 <p align="center">
   <img src="plus.gif" width="100%">
 </p>
-
 
 ## Features
 
