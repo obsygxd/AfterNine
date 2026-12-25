@@ -92,7 +92,7 @@ AfterNine+ is an independent third-party modification and is not affiliated with
 ## License
 
 This project is distributed under the
-[AfterNine+ License](LICENSE).
+[AfterNine+ License](LICENSE.md).
 
 Thank you to everyone who supported the project, provided feedback and helped improve AfterNine+.
 
