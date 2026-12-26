@@ -4,7 +4,7 @@
 [View VirusTotal scan results](https://www.virustotal.com/gui/file/6ba50315b5831a175645bf16c79411f041892e6d5b79a4d7b74c80c130f08563?nocache=1)
 
 <p align="center">
-  <img src="plus-cover.png" width="600">
+  <img src="plus-cover.png" width="1000">
 </p>
 
 
