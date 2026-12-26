@@ -40,7 +40,7 @@ Showcase your favorite vehicles, customize your environment, explore cinematic c
 
 ---
 
-## AfterNine Studio
+## AfterNine+ Studio
 
 A dedicated customization interface that allows you to personalize your entire main menu experience.
 
@@ -142,34 +142,6 @@ A fully integrated music player designed for the AfterNine+ main menu experience
 
 ---
 
-## What's New in v1.1
-
-The final planned feature update introduces new environments, expanded customization options and visual improvements.
-
-### New Features
-
-- Seven available showroom environments
-- New camera modes
-- New lighting presets
-- Custom preset management system
-- Six selectable branding styles
-- Custom accent color editor
-- Interactive color wheel and HEX input
-- Custom license plate support
-- Integrated vehicle statistics
-
-### Improvements & Bug Fixes
-
-- Refined Monochrome branding
-- Preserved original orange BeamNG branding elements
-- Removed camera shake
-- Fixed unintended vehicle material changes when opening Advanced Paint
-- Improved interface consistency
-- Updated AfterNine Studio version indicator
-- General visual refinements
-
----
-
 ## Download
 
 [![Download](https://img.shields.io/badge/Download-Latest%20Release-FFD166?style=for-the-badge)](../../releases/latest)
@@ -229,23 +201,6 @@ When reporting an issue, include:
 - AfterNine+ version
 - Description of the issue
 - Screenshots or relevant logs
-
----
-
-## Project Status
-
-| Information | Details |
-| :--- | :--- |
-| Project | AfterNine+ |
-| Current Version | 1.1 |
-| Availability | Free |
-| Developer | obsygxd |
-
----
-
-## Disclaimer
-
-AfterNine+ is an independent community modification and is not affiliated with or endorsed by BeamNG GmbH.
 
 ---
 
