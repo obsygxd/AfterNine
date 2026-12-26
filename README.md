@@ -32,7 +32,7 @@ All features are included, with no paywalls, premium upgrades or restricted func
 <h2>Showcase</h2>
 
 <p align="center">
-  <img src="plus.gif" width="100%">
+  <img src="afternineplus.gif" width="100%">
 </p>
 
 ## Features
