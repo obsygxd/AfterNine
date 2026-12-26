@@ -7,108 +7,261 @@
   <img src="plus-cover.png" width="600">
 </p>
 
-<p align="center">
-  <b>A customizable dynamic main menu for BeamNG.drive</b>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Dynamic_Menu-eab308?style=flat-square">
-  <img src="https://img.shields.io/badge/Studio-8b5cf6?style=flat-square">
-  <img src="https://img.shields.io/badge/Custom_Music-22c55e?style=flat-square">
-  <img src="https://img.shields.io/badge/Real--Time_3D-3b82f6?style=flat-square">
-  <img src="https://img.shields.io/badge/Cinematic_Camera-ef4444?style=flat-square">
-</p>
 
 # AfterNine+
 
-### A customizable dynamic main menu for BeamNG.drive
+### CUSTOMIZABLE DYNAMIC MAIN MENU FOR BEAMNG.DRIVE
+
+![Version](https://img.shields.io/badge/Version-1.1-FFD166)
+![Price](https://img.shields.io/badge/Price-Free-brightgreen)
+![Game](https://img.shields.io/badge/Game-BeamNG.drive-orange)
 
 AfterNine+ transforms the default BeamNG.drive main menu into a fully customizable, real-time 3D automotive showroom.
 
-Your vehicles, your music, your atmosphere.
-
-All features are included, with no paywalls, premium upgrades or restricted functionality.
-
-<h2>Showcase</h2>
+Showcase your favorite vehicles, customize your environment, explore cinematic camera modes and enjoy your own music directly from the main menu.
 
 <p align="center">
   <img src="afternineplus.gif" width="100%">
 </p>
 
+---
+
 ## Features
 
 ### Dynamic Main Menu
-- Real-time 3D vehicle rendering
-- Smooth cinematic camera transitions
+
+- Real-time 3D vehicle showcase
+- Smooth cinematic camera movements
 - Randomized vehicle selection
-- Support for official and modded vehicles
-- Support for custom saved configurations
+- Official and modded vehicle support
+- Factory and custom vehicle configurations
+- Personalized vehicle lineup
+- Seamless main menu integration
 
-### AfterNine Studio
-- Customizable vehicle lineup
-- Favorite vehicle selection
-- Multiple showroom environments
-- Adjustable lighting presets
-- Multiple camera modes
-- Factory and advanced paint customization
-- Independent Paint 1, Paint 2 and Paint 3 controls
+---
 
-### Integrated Music Player
+## AfterNine Studio
+
+A dedicated customization interface that allows you to personalize your entire main menu experience.
+
+### Vehicle Customization
+
+- Official and modded vehicle selection
+- Factory and custom configurations
+- Favorite vehicle lineup
+- Randomized vehicle selection
+- Integrated vehicle statistics
+
+### Advanced Paint System
+
+- Factory paint presets
+- Independent Paint 1, Paint 2 and Paint 3
+- Custom paint colors
+- Metallic adjustment
+- Roughness adjustment
+- Clearcoat adjustment
+- Clearcoat roughness adjustment
+
+### Showrooms & Environments
+
+Choose between seven different environments, each offering a unique atmosphere for your vehicle showcase.
+
+Explore automotive studios and outdoor locations with different lighting conditions and visual styles.
+
+### Camera Modes
+
+- Cinematic Camera
+- Orbit Camera
+- Gallery Glide
+- Long Lens Portrait
+
+Smooth camera movements designed to showcase your vehicles from different perspectives.
+
+### Lighting Presets
+
+- Original
+- Golden Hour
+- Gallery Warm
+- Softbox Neutral
+
+### Interface & Branding
+
+Choose between six different branding styles:
+
+| Branding | Description |
+| :--- | :--- |
+| AfterNine+ | Original AfterNine branding |
+| BeamNG.drive Original | Original BeamNG.drive branding |
+| BeamNG.drive White & Orange | Alternative BeamNG branding |
+| Monochrome White | White monochrome theme |
+| Monochrome Black | Black monochrome theme |
+| Hidden | Minimal interface without branding |
+
+### Custom Accent Colors
+
+- Interactive color wheel
+- HEX color input
+- Brightness adjustment
+- Live color preview
+- Custom interface accent colors
+
+### License Plate Customization
+
+- Custom license plate text
+- Apply Plate functionality
+- Toggleable AfterNine license plate branding
+
+### Preset System
+
+Create and manage your favorite showroom setups.
+
+- Create presets
+- Save presets
+- Load presets
+- Overwrite presets
+- Delete presets
+
+---
+
+## Integrated Music Player
+
+A fully integrated music player designed for the AfterNine+ main menu experience.
+
 - Custom music support
-- Playlist management
-- Play, pause, skip and previous controls
+- Playlist creation and management
 - Automatic track switching
-- Track replay
-- Adjustable volume
-- Environmental audio and ambience
+- Play and pause controls
+- Previous and next track controls
+- Track repeat
+- Interactive seek bar
+- Animated Now Playing interface
+- Scrolling track titles
+- Adjustable music volume
+- Audio reverb
+- Toggleable ambient sounds
+
+---
+
+## What's New in v1.1
+
+The final planned feature update introduces new environments, expanded customization options and visual improvements.
+
+### New Features
+
+- Seven available showroom environments
+- New camera modes
+- New lighting presets
+- Custom preset management system
+- Six selectable branding styles
+- Custom accent color editor
+- Interactive color wheel and HEX input
+- Custom license plate support
+- Integrated vehicle statistics
+
+### Improvements & Bug Fixes
+
+- Refined Monochrome branding
+- Preserved original orange BeamNG branding elements
+- Removed camera shake
+- Fixed unintended vehicle material changes when opening Advanced Paint
+- Improved interface consistency
+- Updated AfterNine Studio version indicator
+- General visual refinements
+
+---
+
+## Download
+
+[![Download](https://img.shields.io/badge/Download-Latest%20Release-FFD166?style=for-the-badge)](../../releases/latest)
+
+---
 
 ## Installation
 
-1. Place `AfterNine_Plus.zip` into your BeamNG.drive mods folder.
-2. Enable the mod in the Mod Manager.
-3. Restart the game.
+1. Download `AfterNine_Plus.zip` from the Releases section.
+2. Open your BeamNG.drive user folder.
+3. Navigate to the `mods` folder.
+4. Place the ZIP file inside the folder.
+5. Launch BeamNG.drive.
+
+> [!IMPORTANT]
+> Do not extract the ZIP file.
+> Remove previous versions before installing an update.
+
+---
 
 ## Performance
 
-AfterNine+ renders a real-time 3D environment directly in the main menu. Performance may vary depending on your hardware, selected vehicle and graphical settings.
+AfterNine+ renders a real-time 3D environment instead of a static main menu background.
 
-## Known Issues
+Performance may vary depending on:
 
-The following issues are currently known:
+- Hardware specifications
+- Graphics settings
+- Selected vehicle
+- Selected environment
+- Installed third-party modifications
 
-| Feature | Description |
-|---|---|
-| License Plate | Changing the license plate text does not work. |
-| Car Stats | The vehicle statistics section is currently non-functional. |
-| Photo Mode | Pressing the H key does not trigger its intended action. |
-| Presets | The preset functionality is currently non-functional. |
-| Vehicle Paint | Original vehicle configuration colors may not load correctly. |
-| Mod Compatibility | Certain third-party vehicles may experience compatibility issues. |
+---
 
-## Reporting Issues
+## Compatibility
 
-If you encounter a bug that is not listed above, please report it through [GitHub Issues](../../issues).
+AfterNine+ supports:
 
-When submitting a bug report, please include:
+- Official BeamNG.drive vehicles
+- Modded vehicles
+- Factory vehicle configurations
+- Custom saved configurations
+
+> [!NOTE]
+> Compatibility with every third-party modification cannot be guaranteed.
+> Future BeamNG.drive updates may affect certain features.
+
+---
+
+## Bug Reports & Feedback
+
+Please use the [Issues](../../issues) section to report bugs or provide feedback.
+
+When reporting an issue, include:
 
 - BeamNG.drive version
-- Steps to reproduce the issue
-- Expected behavior
-- Actual behavior
-- Screenshots or logs, if available
+- AfterNine+ version
+- Description of the issue
+- Screenshots or relevant logs
 
-Thank you for your patience and feedback.
+---
+
+## Project Status
+
+| Information | Details |
+| :--- | :--- |
+| Project | AfterNine+ |
+| Current Version | 1.1 |
+| Availability | Free |
+| Developer | obsygxd |
+| Development Status | Final planned feature release |
+
+---
 
 ## Disclaimer
 
-AfterNine+ is an independent third-party modification and is not affiliated with or endorsed by BeamNG GmbH.
+AfterNine+ is an independent community modification and is not affiliated with or endorsed by BeamNG GmbH.
 
-## AfterNine+ | Developed by obsygxd
+## Credits
 
-## License
+Developed by [obsygxd](https://github.com/obsygxd).
 
-This project is distributed under the [AfterNine+ License](./LICENSE.md).
+Thank you to everyone who downloaded, tested and supported AfterNine+ throughout its development.
 
-Thank you to everyone who supported the project, provided feedback and helped improve AfterNine+.
+---
 
-Enjoy your new main menu.
+<div align="center">
+
+### Your cars. Your music. Your showroom.
+
+**AfterNine+**
+
+*Make the main menu yours.*
+
+</div>
