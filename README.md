@@ -283,13 +283,22 @@ Community contributions are welcome.
 
 ---
 
-## Third-Party Content
+### Third-Party Assets
 
 All third-party assets, music, trademarks and game-related
 content belong to their respective owners.
 
-Third-party content remains subject to its original
-licensing terms and is not covered by the project's MIT License.
+| Asset | Author | Source | License |
+| :--- | :--- | :--- | :--- |
+| HDRI Environment | Greg Zaal | [Poly Haven](https://polyhaven.com/) | CC0 1.0 |
+| HDRI Backplates | Rico Cilliers | [Poly Haven](https://polyhaven.com/) | CC0 1.0 |
+| Forget Me Not (Menu Music) | See original asset page | [OpenGameArt](https://opengameart.org/) | CC0 1.0 |
+
+Special thanks to the Poly Haven contributors for providing
+high-quality, freely available assets.
+
+Third-party assets retain their original CC0 license
+and are not covered by the project's MIT License.
 
 ---
 
