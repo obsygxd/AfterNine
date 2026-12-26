@@ -1,0 +1,1 @@
+{"name":"spawn_default","class":"SpawnSphere","persistentId":"6f98ed91-348e-4a69-b394-24c49f55c784","__parent":"PlayerDropPoints","position":[0,0,0.035],"rotationMatrix":[0.70710678,0.70710678,0,-0.70710678,0.70710678,0,0,0,1],"dataBlock":"SpawnSphereMarker","hidden":true,"spawnClass":"BeamNGVehicle","spawnDatablock":"default_vehicle"}

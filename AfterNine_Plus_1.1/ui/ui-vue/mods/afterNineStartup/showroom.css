@@ -1,0 +1,28 @@
+/* Career back can mount Play before the router returns to the showroom. */
+html.after-nine-showroom .app-pause-button-host,
+html.after-nine-showroom .app-uiapps-overlay-wrapper,
+html.after-nine-showroom .play-view,
+html.after-nine-showroom .crosshair-overlay,
+html.after-nine-showroom .crosshair-title,
+html.after-nine-showroom .popup-type-activity,
+html.after-nine-showroom .vue-app-main:has(.play-view) .app-infobar-wrapper {
+  display: none;
+}
+
+/* The route transition can keep the stock grid mounted under the outgoing view. */
+html.after-nine-showroom .mainmenu-container .stage > .primary,
+html.after-nine-showroom .mainmenu-container .mainmenu-title {
+  visibility: hidden;
+}
+
+html.after-nine-showroom body::before {
+  content: "";
+  position: fixed;
+  z-index: 0;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(10, 15, 20, .93), rgba(10, 16, 22, .76) 24%, rgba(12, 21, 28, .37) 48%, rgba(9, 16, 24, .18) 77%),
+    linear-gradient(0deg, rgba(4, 8, 12, .76), transparent 30%, transparent 70%, rgba(8, 12, 18, .42)),
+    radial-gradient(ellipse at 68% 48%, transparent 20%, rgba(5, 10, 16, .40));
+}

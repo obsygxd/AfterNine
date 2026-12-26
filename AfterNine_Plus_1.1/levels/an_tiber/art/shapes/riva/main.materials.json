@@ -1,0 +1,341 @@
+{
+  "tb09_softBase": {
+    "name": "tb09_softBase",
+    "mapTo": "tb09_softBase",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.00018,
+          0.00024,
+          0.00036,
+          0.963
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1,
+        "baseColorMap": "/levels/an_tiber/art/shapes/riva/contact.color.dds",
+        "useAnisotropic": true,
+        "opacityMap": "/levels/an_tiber/art/shapes/riva/chassis.data.dds",
+        "opacityFactor": 0.963
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "LerpAlpha",
+    "dynamicCubemap": false,
+    "castShadows": false,
+    "translucent": true,
+    "translucentZWrite": false,
+    "cubemap": "BlackSkyCubemap"
+  },
+  "tb09_softTyre": {
+    "name": "tb09_softTyre",
+    "mapTo": "tb09_softTyre",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.00018,
+          0.00024,
+          0.00036,
+          0.98
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1,
+        "baseColorMap": "/levels/an_tiber/art/shapes/riva/contact.color.dds",
+        "useAnisotropic": true,
+        "opacityMap": "/levels/an_tiber/art/shapes/riva/axle.data.dds",
+        "opacityFactor": 0.98
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "LerpAlpha",
+    "dynamicCubemap": false,
+    "castShadows": false,
+    "translucent": true,
+    "translucentZWrite": false,
+    "cubemap": "BlackSkyCubemap"
+  },
+  "tb09_photo": {
+    "name": "tb09_photo",
+    "mapTo": "tb09_photo",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1,
+        "useAnisotropic": true,
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveIntensityNits": 302,
+        "emissiveMap": "/levels/an_tiber/art/shapes/riva/lungotevere.hdr.dds"
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false,
+    "castShadows": false,
+    "cubemap": "BlackSkyCubemap"
+  },
+  "tb09_cobble": {
+    "name": "tb09_cobble",
+    "mapTo": "tb09_cobble",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.561,
+          0.552,
+          0.55,
+          1
+        ],
+        "roughnessFactor": 1,
+        "metallicFactor": 0,
+        "baseColorMap": "/levels/an_tiber/art/shapes/riva/sampietrini.color.dds",
+        "roughnessMap": "/levels/an_tiber/art/shapes/riva/sampietrini.data.dds",
+        "normalMap": "/levels/an_tiber/art/shapes/riva/sampietrini.normal.dds",
+        "normalMapStrength": 1.05,
+        "ambientOcclusionMap": "/levels/an_tiber/art/shapes/riva/sampietrini_ao.data.dds",
+        "ambientOcclusionMapUseUV": 1,
+        "useAnisotropic": true,
+        "vertColor": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false,
+    "castShadows": true
+  },
+  "tb09_leaves": {
+    "name": "tb09_leaves",
+    "mapTo": "tb09_leaves",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.536,
+          0.548,
+          0.566,
+          1
+        ],
+        "roughnessFactor": 1,
+        "metallicFactor": 0,
+        "baseColorMap": "/levels/an_tiber/art/shapes/riva/platano.color.dds",
+        "roughnessMap": "/levels/an_tiber/art/shapes/riva/platano.data.dds",
+        "normalMap": "/levels/an_tiber/art/shapes/riva/platano.normal.dds",
+        "normalMapStrength": 0.94,
+        "ambientOcclusionMap": "/levels/an_tiber/art/shapes/riva/platano_ao.data.dds",
+        "ambientOcclusionMapUseUV": 0,
+        "useAnisotropic": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": true,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false,
+    "castShadows": true,
+    "subSurface": true,
+    "subSurfaceIntensity": 0.26
+  },
+  "tb09_meadow": {
+    "name": "tb09_meadow",
+    "mapTo": "tb09_meadow",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.86,
+          0.895,
+          0.81,
+          1
+        ],
+        "roughnessFactor": 1,
+        "metallicFactor": 0,
+        "baseColorMap": "/levels/an_tiber/art/shapes/riva/platano.color.dds",
+        "roughnessMap": "/levels/an_tiber/art/shapes/riva/platano.data.dds",
+        "normalMap": "/levels/an_tiber/art/shapes/riva/platano.normal.dds",
+        "normalMapStrength": 1,
+        "ambientOcclusionMap": "/levels/an_tiber/art/shapes/riva/platano_ao.data.dds",
+        "ambientOcclusionMapUseUV": 0,
+        "useAnisotropic": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": true,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false,
+    "castShadows": true,
+    "subSurface": true,
+    "subSurfaceIntensity": 0.42
+  },
+  "tb09_limestone": {
+    "name": "tb09_limestone",
+    "mapTo": "tb09_limestone",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.78,
+          0.76,
+          0.73,
+          1
+        ],
+        "roughnessFactor": 1,
+        "metallicFactor": 0,
+        "baseColorMap": "/levels/an_tiber/art/shapes/riva/travertino.color.dds",
+        "roughnessMap": "/levels/an_tiber/art/shapes/riva/travertino.data.dds",
+        "normalMap": "/levels/an_tiber/art/shapes/riva/travertino.normal.dds",
+        "normalMapStrength": 0.94,
+        "ambientOcclusionMap": "/levels/an_tiber/art/shapes/riva/travertino_ao.data.dds",
+        "ambientOcclusionMapUseUV": 0,
+        "useAnisotropic": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false,
+    "castShadows": true
+  },
+  "tb09_crown": {
+    "name": "tb09_crown",
+    "mapTo": "tb09_crown",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.37,
+          0.516,
+          0.209,
+          1
+        ],
+        "roughnessFactor": 1.26,
+        "metallicFactor": 0,
+        "baseColorMap": "/levels/an_tiber/art/shapes/riva/platano.color.dds",
+        "roughnessMap": "/levels/an_tiber/art/shapes/riva/platano.data.dds",
+        "normalMap": "/levels/an_tiber/art/shapes/riva/platano.normal.dds",
+        "normalMapStrength": 0.94,
+        "ambientOcclusionMap": "/levels/an_tiber/art/shapes/riva/platano_ao.data.dds",
+        "ambientOcclusionMapUseUV": 0,
+        "useAnisotropic": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false,
+    "castShadows": true,
+    "subSurface": true,
+    "subSurfaceIntensity": 0.09
+  },
+  "tb09_bark": {
+    "name": "tb09_bark",
+    "mapTo": "tb09_bark",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.37,
+          0.35,
+          0.309,
+          1
+        ],
+        "roughnessFactor": 1,
+        "metallicFactor": 0,
+        "baseColorMap": "/levels/an_tiber/art/shapes/riva/corteccia.color.dds",
+        "roughnessMap": "/levels/an_tiber/art/shapes/riva/corteccia.data.dds",
+        "normalMap": "/levels/an_tiber/art/shapes/riva/corteccia.normal.dds",
+        "normalMapStrength": 1.05,
+        "ambientOcclusionMap": "/levels/an_tiber/art/shapes/riva/corteccia_ao.data.dds",
+        "ambientOcclusionMapUseUV": 0,
+        "useAnisotropic": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false,
+    "castShadows": true
+  },
+  "tb09_occlusion": {
+    "name": "tb09_occlusion",
+    "mapTo": "tb09_occlusion",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.001,
+          0.0012,
+          0.0014,
+          0.56
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1,
+        "baseColorMap": "/levels/an_tiber/art/shapes/riva/contact.color.dds",
+        "useAnisotropic": true,
+        "opacityMap": "/levels/an_tiber/art/shapes/riva/occlusione.data.dds",
+        "opacityFactor": 0.56
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "LerpAlpha",
+    "dynamicCubemap": false,
+    "castShadows": false,
+    "translucent": true,
+    "translucentZWrite": false,
+    "cubemap": "BlackSkyCubemap"
+  }
+}

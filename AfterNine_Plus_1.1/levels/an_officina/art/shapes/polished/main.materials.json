@@ -1,0 +1,1910 @@
+{
+  "of09_floor": {
+    "name": "of09_floor",
+    "mapTo": "of09_floor",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0.035,
+        "roughnessFactor": 1,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/polish.color.dds",
+        "useAnisotropic": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/microfinish.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/levelled.normal.dds",
+        "normalMapStrength": 0.29,
+        "ambientOcclusionMap": "/levels/an_officina/art/shapes/polished/occlusion.data.dds",
+        "clearCoatFactor": 0.88,
+        "clearCoatMap": "/levels/an_officina/art/shapes/polished/varnish.data.dds",
+        "clearCoatRoughnessFactor": 0.065
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": true,
+    "groundType": "ASPHALT"
+  },
+  "of09_timber": {
+    "name": "of09_timber",
+    "mapTo": "of09_timber",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0.018,
+        "roughnessFactor": 1,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/silverAsh.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/ashR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/ashN.normal.dds",
+        "normalMapStrength": 0.49
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_frame": {
+    "name": "of09_frame",
+    "mapTo": "of09_frame",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.18354899846495082,
+          0.215764399609395,
+          0.20471011883667684,
+          1
+        ],
+        "metallicFactor": 0.127,
+        "roughnessFactor": 0.6,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/paint.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/paintR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/paintN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_white": {
+    "name": "of09_white",
+    "mapTo": "of09_white",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.6387794556508168,
+          0.6523701054108211,
+          0.6054842999109072,
+          1
+        ],
+        "metallicFactor": 0.052,
+        "roughnessFactor": 0.61,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/paint.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/paintR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/paintN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_cloud": {
+    "name": "of09_cloud",
+    "mapTo": "of09_cloud",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.4534564754857306,
+          0.4761772653974402,
+          0.4478708418004099,
+          1
+        ],
+        "metallicFactor": 0.084,
+        "roughnessFactor": 0.62,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/paint.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/paintR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/paintN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_rail": {
+    "name": "of09_rail",
+    "mapTo": "of09_rail",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.7372047873606051,
+          0.744530171266715,
+          0.6940805197968822,
+          1
+        ],
+        "metallicFactor": 0.188,
+        "roughnessFactor": 0.51,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/paint.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/paintR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/paintN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_door": {
+    "name": "of09_door",
+    "mapTo": "of09_door",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.5174013674966733,
+          0.5295232224172772,
+          0.4995052766030301,
+          1
+        ],
+        "metallicFactor": 0.084,
+        "roughnessFactor": 0.58,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/paint.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/paintR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/paintN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_web": {
+    "name": "of09_web",
+    "mapTo": "of09_web",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.11657577617857154,
+          0.1390224537347025,
+          0.1332085131842997,
+          1
+        ],
+        "metallicFactor": 0.148,
+        "roughnessFactor": 0.624,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/paint.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/paintR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/paintN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_wall": {
+    "name": "of09_wall",
+    "mapTo": "of09_wall",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.2976526404492112,
+          0.2388279842720483,
+          0.18698850875884424,
+          1
+        ],
+        "metallicFactor": 0.096,
+        "roughnessFactor": 0.76,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/oxide.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/oxideR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/oxideN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_cork": {
+    "name": "of09_cork",
+    "mapTo": "of09_cork",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.1701383732233124,
+          0.14198029068573553,
+          0.11657577617857154,
+          1
+        ],
+        "metallicFactor": 0.075,
+        "roughnessFactor": 0.74,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/oxide.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/oxideR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/oxideN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_lead": {
+    "name": "of09_lead",
+    "mapTo": "of09_lead",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.08919350686224782,
+          0.10363409665513738,
+          0.10114516420959989,
+          1
+        ],
+        "metallicFactor": 0.19,
+        "roughnessFactor": 0.67,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/oxide.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/oxideR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/oxideN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_dust": {
+    "name": "of09_dust",
+    "mapTo": "of09_dust",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.27583283346124515,
+          0.22331040834112742,
+          0.14799802298268516,
+          1
+        ],
+        "metallicFactor": 0.06,
+        "roughnessFactor": 0.87,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/oxide.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/oxideR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/oxideN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_concrete": {
+    "name": "of09_concrete",
+    "mapTo": "of09_concrete",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.3837746464879752,
+          0.3837746464879752,
+          0.348864834082879,
+          1
+        ],
+        "metallicFactor": 0.004,
+        "roughnessFactor": 0.84,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/cement.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/cementR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/cementN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_linoleum": {
+    "name": "of09_linoleum",
+    "mapTo": "of09_linoleum",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.30212549635885283,
+          0.3203815487918104,
+          0.3066347662031576,
+          1
+        ],
+        "metallicFactor": 0.02,
+        "roughnessFactor": 0.58,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/cement.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/cementR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/cementN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_edge": {
+    "name": "of09_edge",
+    "mapTo": "of09_edge",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.38891025653905886,
+          0.41514809165590655,
+          0.38891025653905886,
+          1
+        ],
+        "metallicFactor": 0.476,
+        "roughnessFactor": 0.57,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/zinc.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/zincR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/zincN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": true
+  },
+  "of09_exhaust": {
+    "name": "of09_exhaust",
+    "mapTo": "of09_exhaust",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.4761772653974402,
+          0.49361620131107364,
+          0.4478708418004099,
+          1
+        ],
+        "metallicFactor": 0.61,
+        "roughnessFactor": 0.53,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/zinc.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/zincR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/zincN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": true
+  },
+  "of09_zinc": {
+    "name": "of09_zinc",
+    "mapTo": "of09_zinc",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.5174013674966733,
+          0.5795466117825252,
+          0.5795466117825252,
+          1
+        ],
+        "metallicFactor": 0.69,
+        "roughnessFactor": 0.55,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/zinc.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/zincR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/zincN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": true
+  },
+  "of09_cast": {
+    "name": "of09_cast",
+    "mapTo": "of09_cast",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.1247409453870513,
+          0.14497212559723088,
+          0.13035227805624436,
+          1
+        ],
+        "metallicFactor": 0.54,
+        "roughnessFactor": 0.59,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/zinc.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/zincR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/zincN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": true
+  },
+  "of09_aluminum": {
+    "name": "of09_aluminum",
+    "mapTo": "of09_aluminum",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.744530171266715,
+          0.7742273142184416,
+          0.7299188933520705,
+          1
+        ],
+        "metallicFactor": 0.8,
+        "roughnessFactor": 0.46,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/brush.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/brushR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/brushN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": true
+  },
+  "of09_stainless": {
+    "name": "of09_stainless",
+    "mapTo": "of09_stainless",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.5174013674966733,
+          0.5417983559501369,
+          0.5542270877660852,
+          1
+        ],
+        "metallicFactor": 0.84,
+        "roughnessFactor": 0.39,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/brush.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/brushR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/brushN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": true
+  },
+  "of09_chrome": {
+    "name": "of09_chrome",
+    "mapTo": "of09_chrome",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.9322768502645428,
+          0.9157501292792527,
+          0.8122414898984895,
+          1
+        ],
+        "metallicFactor": 0.93,
+        "roughnessFactor": 0.31,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/brush.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/brushR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/brushN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": true
+  },
+  "of09_brass": {
+    "name": "of09_brass",
+    "mapTo": "of09_brass",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.49361620131107364,
+          0.3297290329675149,
+          0.1332085131842997,
+          1
+        ],
+        "metallicFactor": 0.76,
+        "roughnessFactor": 0.49,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/brush.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/brushR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/brushN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": true
+  },
+  "of09_copper": {
+    "name": "of09_copper",
+    "mapTo": "of09_copper",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.3203815487918104,
+          0.18014428915439032,
+          0.10114516420959989,
+          1
+        ],
+        "metallicFactor": 0.7,
+        "roughnessFactor": 0.58,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/brush.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/brushR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/brushN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": true
+  },
+  "of09_peg": {
+    "name": "of09_peg",
+    "mapTo": "of09_peg",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.1904628788224093,
+          0.23489525921588023,
+          0.24279635325400195,
+          1
+        ],
+        "metallicFactor": 0.35,
+        "roughnessFactor": 0.72,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/perforated.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/perforatedR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/perforatedN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_tread": {
+    "name": "of09_tread",
+    "mapTo": "of09_tread",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.38891025653905886,
+          0.4423229488192018,
+          0.4590798924241601,
+          1
+        ],
+        "metallicFactor": 0.55,
+        "roughnessFactor": 0.61,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/tread.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/treadR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/treadN.normal.dds",
+        "normalMapStrength": 1.15
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": true
+  },
+  "of09_barrel": {
+    "name": "of09_barrel",
+    "mapTo": "of09_barrel",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.051122050056493396,
+          0.11657577617857154,
+          0.11657577617857154,
+          1
+        ],
+        "metallicFactor": 0.147,
+        "roughnessFactor": 0.55,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/laquer.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/laquerR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/laquerN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_ochre": {
+    "name": "of09_ochre",
+    "mapTo": "of09_ochre",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.31118049905798434,
+          0.173439036332135,
+          0.04943345755590796,
+          1
+        ],
+        "metallicFactor": 0.069,
+        "roughnessFactor": 0.64,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/laquer.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/laquerR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/laquerN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_red": {
+    "name": "of09_red",
+    "mapTo": "of09_red",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.2549158565663851,
+          0.04614884242235095,
+          0.03287591694838383,
+          1
+        ],
+        "metallicFactor": 0.072,
+        "roughnessFactor": 0.53,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/laquer.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/laquerR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/laquerN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_black": {
+    "name": "of09_black",
+    "mapTo": "of09_black",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.014310519374884064,
+          0.01991783843878572,
+          0.023103556157921437,
+          1
+        ],
+        "metallicFactor": 0.16,
+        "roughnessFactor": 0.51,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/laquer.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/laquerR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/laquerN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_umber": {
+    "name": "of09_umber",
+    "mapTo": "of09_umber",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.173439036332135,
+          0.09626612306333969,
+          0.05459227728176034,
+          1
+        ],
+        "metallicFactor": 0.12,
+        "roughnessFactor": 0.62,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/laquer.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/laquerR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/laquerN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_porcelain": {
+    "name": "of09_porcelain",
+    "mapTo": "of09_porcelain",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.8433697303921693,
+          0.8355277914608409,
+          0.7299188933520705,
+          1
+        ],
+        "metallicFactor": 0.013,
+        "roughnessFactor": 0.42,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/laquer.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/laquerR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/laquerN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_seal": {
+    "name": "of09_seal",
+    "mapTo": "of09_seal",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.007155037004573032,
+          0.009696328701658229,
+          0.011126082368383245,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.85,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/vulcan.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/vulcanR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/vulcanN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_rubber": {
+    "name": "of09_rubber",
+    "mapTo": "of09_rubber",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.0370285141619602,
+          0.03847274632019464,
+          0.0370285141619602,
+          1
+        ],
+        "metallicFactor": 0.007,
+        "roughnessFactor": 0.82,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/vulcan.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/vulcanR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/vulcanN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_mat": {
+    "name": "of09_mat",
+    "mapTo": "of09_mat",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.06190747560545576,
+          0.07176144884623908,
+          0.07382776632778461,
+          1
+        ],
+        "metallicFactor": 0.03,
+        "roughnessFactor": 0.82,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/vulcan.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/vulcanR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/vulcanN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_oak": {
+    "name": "of09_oak",
+    "mapTo": "of09_oak",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.37361502464620194,
+          0.2888159727972186,
+          0.20471011883667684,
+          1
+        ],
+        "metallicFactor": 0.02,
+        "roughnessFactor": 0.68,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/grain.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/grainR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/grainN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_crate": {
+    "name": "of09_crate",
+    "mapTo": "of09_crate",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.267358060183772,
+          0.20471011883667684,
+          0.14198029068573553,
+          1
+        ],
+        "metallicFactor": 0.008,
+        "roughnessFactor": 0.78,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/grain.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/grainR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/grainN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_slate": {
+    "name": "of09_slate",
+    "mapTo": "of09_slate",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.05637409755197975,
+          0.08021925873621505,
+          0.08021925873621505,
+          1
+        ],
+        "metallicFactor": 0.005,
+        "roughnessFactor": 0.92,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/twill.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/twillR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/twillN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_cloth": {
+    "name": "of09_cloth",
+    "mapTo": "of09_cloth",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.33445780792388924,
+          0.3250369625210763,
+          0.28445206156002445,
+          1
+        ],
+        "metallicFactor": 0.008,
+        "roughnessFactor": 0.91,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/twill.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/twillR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/twillN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_rag": {
+    "name": "of09_rag",
+    "mapTo": "of09_rag",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.16364067148528988,
+          0.215764399609395,
+          0.25084023643640047,
+          1
+        ],
+        "metallicFactor": 0.008,
+        "roughnessFactor": 0.93,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/twill.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/twillR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/twillN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_resinBox": {
+    "name": "of09_resinBox",
+    "mapTo": "of09_resinBox",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.12198571316961948,
+          0.1390224537347025,
+          0.12752977781342206,
+          1
+        ],
+        "metallicFactor": 0.009,
+        "roughnessFactor": 0.8,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/case.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/caseR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/caseN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_graphite": {
+    "name": "of09_graphite",
+    "mapTo": "of09_graphite",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.03561436968491877,
+          0.04614884242235095,
+          0.04943345755590796,
+          1
+        ],
+        "metallicFactor": 0.019,
+        "roughnessFactor": 0.72,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/case.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/caseR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/caseN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_bottle": {
+    "name": "of09_bottle",
+    "mapTo": "of09_bottle",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.11926401300504741,
+          0.1668722718907655,
+          0.1668722718907655,
+          1
+        ],
+        "metallicFactor": 0.02,
+        "roughnessFactor": 0.71,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/case.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/caseR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/caseN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_paper": {
+    "name": "of09_paper",
+    "mapTo": "of09_paper",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.6253447208024265,
+          0.5859729839496614,
+          0.4761772653974402,
+          1
+        ],
+        "metallicFactor": 0.002,
+        "roughnessFactor": 0.95,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/case.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/caseR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/caseN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_officeGlass": {
+    "name": "of09_officeGlass",
+    "mapTo": "of09_officeGlass",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.267358060183772,
+          0.40982573843632336,
+          0.39929329990267437,
+          0.79
+        ],
+        "metallicFactor": 0.16,
+        "roughnessFactor": 0.124,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/clear.color.dds",
+        "useAnisotropic": true,
+        "vertColor": false,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/clearR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/clearN.normal.dds",
+        "normalMapStrength": 0.3,
+        "opacityFactor": 0.174
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": true,
+    "translucentBlendOp": "LerpAlpha",
+    "dynamicCubemap": true,
+    "castShadows": false,
+    "translucent": true,
+    "translucentZWrite": false,
+    "invertBackFaceNormals": true
+  },
+  "of09_panel": {
+    "name": "of09_panel",
+    "mapTo": "of09_panel",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.009021491898012131,
+          0.014310519374884064,
+          0.016988052089250045,
+          1
+        ],
+        "metallicFactor": 0.33,
+        "roughnessFactor": 0.23,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/clear.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/clearR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/clearN.normal.dds",
+        "normalMapStrength": 0.3
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_silica": {
+    "name": "of09_silica",
+    "mapTo": "of09_silica",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.4368127538003594,
+          0.598941789493296,
+          0.6592239918133873,
+          1
+        ],
+        "metallicFactor": 0.36,
+        "roughnessFactor": 0.26,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/clear.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/clearR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/clearN.normal.dds",
+        "normalMapStrength": 0.3
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_frost": {
+    "name": "of09_frost",
+    "mapTo": "of09_frost",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.8433697303921693,
+          0.9658146535031301,
+          1,
+          1
+        ],
+        "metallicFactor": 0.015,
+        "roughnessFactor": 0.42,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/vellum.color.dds",
+        "useAnisotropic": true,
+        "emissiveFactor": [
+          0.8433697303921693,
+          0.9658146535031301,
+          1
+        ],
+        "emissiveIntensityNits": 1190,
+        "emissiveMap": "/levels/an_officina/art/shapes/polished/vellum.color.dds",
+        "vertColor": false,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/clearR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/clearN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_opal": {
+    "name": "of09_opal",
+    "mapTo": "of09_opal",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          0.9322768502645428,
+          0.7667436168621613,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.29,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/lamp.color.dds",
+        "useAnisotropic": true,
+        "emissiveFactor": [
+          1,
+          0.9322768502645428,
+          0.7667436168621613
+        ],
+        "emissiveIntensityNits": 6120,
+        "emissiveMap": "/levels/an_officina/art/shapes/polished/lamp.color.dds",
+        "vertColor": false,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/lampR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/lampN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_warm": {
+    "name": "of09_warm",
+    "mapTo": "of09_warm",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          0.6186857274987796,
+          0.25084023643640047,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.29,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/lamp.color.dds",
+        "useAnisotropic": true,
+        "emissiveFactor": [
+          1,
+          0.6186857274987796,
+          0.25084023643640047
+        ],
+        "emissiveIntensityNits": 3430,
+        "emissiveMap": "/levels/an_officina/art/shapes/polished/lamp.color.dds",
+        "vertColor": false,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/lampR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/lampN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_porch": {
+    "name": "of09_porch",
+    "mapTo": "of09_porch",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.8199637053235279,
+          0.907547199521614,
+          0.9489649381781952,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.32,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/lamp.color.dds",
+        "useAnisotropic": true,
+        "emissiveFactor": [
+          0.8199637053235279,
+          0.907547199521614,
+          0.9489649381781952
+        ],
+        "emissiveIntensityNits": 2690,
+        "emissiveMap": "/levels/an_officina/art/shapes/polished/lamp.color.dds",
+        "vertColor": false,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/lampR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/lampN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_green": {
+    "name": "of09_green",
+    "mapTo": "of09_green",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.023103556157921437,
+          0.7082977936560323,
+          0.4368127538003594,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.33,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/lamp.color.dds",
+        "useAnisotropic": true,
+        "emissiveFactor": [
+          0.023103556157921437,
+          0.7082977936560323,
+          0.4368127538003594
+        ],
+        "emissiveIntensityNits": 173,
+        "emissiveMap": "/levels/an_officina/art/shapes/polished/lamp.color.dds",
+        "vertColor": false,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/lampR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/lampN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_softTyre": {
+    "name": "of09_softTyre",
+    "mapTo": "of09_softTyre",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.00018,
+          0.00024,
+          0.00036,
+          0.98
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/contact.color.dds",
+        "useAnisotropic": true,
+        "opacityMap": "/levels/an_officina/art/shapes/polished/axle.data.dds",
+        "opacityFactor": 0.98
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "LerpAlpha",
+    "dynamicCubemap": false,
+    "castShadows": false,
+    "translucent": true,
+    "translucentZWrite": false,
+    "cubemap": "BlackSkyCubemap"
+  },
+  "of09_softBase": {
+    "name": "of09_softBase",
+    "mapTo": "of09_softBase",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.00018,
+          0.00024,
+          0.00036,
+          0.915
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/contact.color.dds",
+        "useAnisotropic": true,
+        "opacityMap": "/levels/an_officina/art/shapes/polished/chassis.data.dds",
+        "opacityFactor": 0.915
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "LerpAlpha",
+    "dynamicCubemap": false,
+    "castShadows": false,
+    "translucent": true,
+    "translucentZWrite": false,
+    "cubemap": "BlackSkyCubemap"
+  },
+  "of09_flange": {
+    "name": "of09_flange",
+    "mapTo": "of09_flange",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.5859729839496614,
+          0.5924380303208466,
+          0.5479935021969718,
+          1
+        ],
+        "metallicFactor": 0.054,
+        "roughnessFactor": 0.57,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/paint.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/paintR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/paintN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_girder": {
+    "name": "of09_girder",
+    "mapTo": "of09_girder",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.4368127538003594,
+          0.4590798924241601,
+          0.42590528570714575,
+          1
+        ],
+        "metallicFactor": 0.064,
+        "roughnessFactor": 0.64,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/paint.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/paintR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/paintN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_fishplate": {
+    "name": "of09_fishplate",
+    "mapTo": "of09_fishplate",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.28445206156002445,
+          0.3203815487918104,
+          0.29321614913237454,
+          1
+        ],
+        "metallicFactor": 0.22,
+        "roughnessFactor": 0.61,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/paint.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/paintR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/paintN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_boxSlate": {
+    "name": "of09_boxSlate",
+    "mapTo": "of09_boxSlate",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.06190747560545576,
+          0.07592611945626479,
+          0.07805658995810189,
+          1
+        ],
+        "metallicFactor": 0.01,
+        "roughnessFactor": 0.79,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/case.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/caseR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/caseN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_shellGrey": {
+    "name": "of09_shellGrey",
+    "mapTo": "of09_shellGrey",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.17677432164090326,
+          0.17677432164090326,
+          0.14799802298268516,
+          1
+        ],
+        "metallicFactor": 0.006,
+        "roughnessFactor": 0.81,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/case.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/caseR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/caseN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_spool": {
+    "name": "of09_spool",
+    "mapTo": "of09_spool",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.20471011883667684,
+          0.1701383732233124,
+          0.11129941482466024,
+          1
+        ],
+        "metallicFactor": 0.07,
+        "roughnessFactor": 0.62,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/laquer.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/laquerR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/laquerN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  },
+  "of09_spoolRim": {
+    "name": "of09_spoolRim",
+    "mapTo": "of09_spoolRim",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.08021925873621505,
+          0.07176144884623908,
+          0.05637409755197975,
+          1
+        ],
+        "metallicFactor": 0.13,
+        "roughnessFactor": 0.61,
+        "baseColorMap": "/levels/an_officina/art/shapes/polished/laquer.color.dds",
+        "useAnisotropic": true,
+        "vertColor": true,
+        "roughnessMap": "/levels/an_officina/art/shapes/polished/laquerR.data.dds",
+        "normalMap": "/levels/an_officina/art/shapes/polished/laquerN.normal.dds",
+        "normalMapStrength": 0.89
+      },
+      {},
+      {},
+      {}
+    ],
+    "activeLayers": 1,
+    "version": 1.5,
+    "doubleSided": false,
+    "translucentBlendOp": "None",
+    "dynamicCubemap": false
+  }
+}

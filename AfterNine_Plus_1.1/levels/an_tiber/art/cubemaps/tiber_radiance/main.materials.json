@@ -1,0 +1,15 @@
+{
+  "tiber_radiance": {
+    "name": "tiber_radiance",
+    "class": "CubemapData",
+    "persistentId": "45995a22-f1b0-5750-b961-d97ee1d7ef0e",
+    "cubeFace": [
+      "/levels/an_tiber/art/cubemaps/tiber_radiance/skybox0.hdr.dds",
+      "/levels/an_tiber/art/cubemaps/tiber_radiance/skybox1.hdr.dds",
+      "/levels/an_tiber/art/cubemaps/tiber_radiance/skybox2.hdr.dds",
+      "/levels/an_tiber/art/cubemaps/tiber_radiance/skybox3.hdr.dds",
+      "/levels/an_tiber/art/cubemaps/tiber_radiance/skybox4.hdr.dds",
+      "/levels/an_tiber/art/cubemaps/tiber_radiance/skybox5.hdr.dds"
+    ]
+  }
+}

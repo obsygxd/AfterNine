@@ -1,0 +1,5 @@
+{
+  "bindings": [
+    {"action": "afterNine_togglePhotoMode", "control": "h"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Officina 09",
+  "isAuxiliary": true,
+  "description": "A steel-framed service hall with an upstairs crew lounge.",
+  "defaultSpawnPointName": "spawn_default",
+  "supportsTimeOfDay": false,
+  "supportsTraffic": false,
+  "previews": [
+    "officina.jpg"
+  ]
+}

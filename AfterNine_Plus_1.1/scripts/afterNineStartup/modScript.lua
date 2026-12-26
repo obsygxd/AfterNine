@@ -1,0 +1,5 @@
+setExtensionUnloadMode("afterNineMusic", "manual")
+setExtensionUnloadMode("afterNineCameras", "manual")
+setExtensionUnloadMode("afterNineGaragePack", "manual")
+setExtensionUnloadMode("afterNineStartup", "manual")
+extensions.load("afterNineStartup")

@@ -1,0 +1,11 @@
+{
+  "title": "Tiber",
+  "isAuxiliary": true,
+  "description": "Autumn light on the cobbled bank of the Tiber in Rome.",
+  "defaultSpawnPointName": "spawn_default",
+  "supportsTimeOfDay": false,
+  "supportsTraffic": false,
+  "previews": [
+    "tiber.jpg"
+  ]
+}

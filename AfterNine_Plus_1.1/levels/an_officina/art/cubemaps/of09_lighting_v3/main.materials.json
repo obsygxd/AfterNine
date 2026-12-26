@@ -1,0 +1,15 @@
+{
+  "of09_lighting_v3": {
+    "name": "of09_lighting_v3",
+    "class": "CubemapData",
+    "persistentId": "38a8b751-2a65-4d0e-a502-f6f726db15cf",
+    "cubeFace": [
+      "/levels/an_officina/art/cubemaps/of09_lighting_v3/skybox0.hdr.dds",
+      "/levels/an_officina/art/cubemaps/of09_lighting_v3/skybox1.hdr.dds",
+      "/levels/an_officina/art/cubemaps/of09_lighting_v3/skybox2.hdr.dds",
+      "/levels/an_officina/art/cubemaps/of09_lighting_v3/skybox3.hdr.dds",
+      "/levels/an_officina/art/cubemaps/of09_lighting_v3/skybox4.hdr.dds",
+      "/levels/an_officina/art/cubemaps/of09_lighting_v3/skybox5.hdr.dds"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "afterNine_togglePhotoMode": {
+    "cat": "menu",
+    "order": 998,
+    "ctx": "tlua",
+    "actionMap": "Menu",
+    "onDown": "if extensions.afterNineStartup then extensions.afterNineStartup.photoShortcut() end",
+    "title": "AfterNine+ Photo Mode",
+    "desc": "Toggle the photo mode of the AfterNine+ main menu"
+  }
+}
