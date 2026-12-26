@@ -1,7 +1,7 @@
 
 ## Security
 
-[View VirusTotal scan results](https://www.virustotal.com/gui/file/6ba50315b5831a175645bf16c79411f041892e6d5b79a4d7b74c80c130f08563?nocache=1)
+[View VirusTotal scan results](https://www.virustotal.com/gui/file/92ee4f0c5b7d95231ec06434eeb9c7044dc8a3d5b528dc06994c3a0f6886c86c?nocache=1)
 
 <p align="center">
   <img src="plus-cover.png" width="1000">
