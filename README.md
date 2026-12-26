@@ -285,6 +285,4 @@ of any kind.
 
 **AfterNine+ v1.1**
 
-Your cars. Your music. Your showroom.
-
 </div>
