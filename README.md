@@ -240,7 +240,6 @@ When reporting an issue, include:
 | Current Version | 1.1 |
 | Availability | Free |
 | Developer | obsygxd |
-| Development Status | Final planned feature release |
 
 ---
 
@@ -248,20 +247,80 @@ When reporting an issue, include:
 
 AfterNine+ is an independent community modification and is not affiliated with or endorsed by BeamNG GmbH.
 
+---
+
+## License
+
+AfterNine+ is licensed under the [MIT License](LICENSE).
+
+| Permissions | Limitations | Conditions |
+| :--- | :--- | :--- |
+| Commercial use | No liability | Copyright notice |
+| Modification | No warranty | License notice |
+
+---
+
+## Contributing
+
+Community contributions are welcome.
+
+| Contribution | Description |
+| :--- | :--- |
+| Bug Reports | Report bugs through GitHub Issues |
+| Feature Requests | Suggest new features and improvements |
+| Pull Requests | Submit code improvements |
+| Feedback | Share your experience with AfterNine+ |
+
+---
+
 ## Credits
 
-Developed by [obsygxd](https://github.com/obsygxd).
+| Contributor | Role |
+| :--- | :--- |
+| [obsygxd](https://github.com/obsygxd) | Creator & Developer |
+| BeamNG.drive Community | Feedback & Testing |
+| BeamNG GmbH | Original Game & Engine |
 
-Thank you to everyone who downloaded, tested and supported AfterNine+ throughout its development.
+---
+
+## Third-Party Content
+
+All third-party assets, music, trademarks and game-related
+content belong to their respective owners.
+
+Third-party content remains subject to its original
+licensing terms and is not covered by the project's MIT License.
+
+---
+
+## Disclaimer
+
+AfterNine+ is an independent community modification and is
+not affiliated with, sponsored by or endorsed by BeamNG GmbH.
+
+This modification is provided "as is", without warranty
+of any kind.
+
+---
+
+## Support & Links
+
+| Platform | Link |
+| :--- | :--- |
+| Downloads | [Releases](../../releases) |
+| Bug Reports | [Issues](../../issues) |
+| Developer | [obsygxd](https://github.com/obsygxd) |
+| Steam | [Steam Profile](https://steamcommunity.com/id/obsygxd/) |
+| License | [MIT License](LICENSE) |
 
 ---
 
 <div align="center">
 
-### Your cars. Your music. Your showroom.
+**Copyright © 2026 obsygxd**
 
-**AfterNine+**
+**AfterNine+ v1.1**
 
-*Make the main menu yours.*
+Your cars. Your music. Your showroom.
 
 </div>
